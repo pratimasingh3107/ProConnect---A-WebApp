@@ -40,8 +40,7 @@ Screenshots and live demo link will be added after deployment.
 
 ## 📬 Contact
 Developed by **Pratima Singh**  
-Feel free to connect via ## 📬 Contact
-Developed by **Sweety (Pratima Singh)**  
+Feel free to connect via ## 📬 Contact 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pratima%20Singh-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/pratima-singh-947964278/)  
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-ff69b4?style=flat&logo=netlify)](https://pratimasingh-portfolio.netlify.app/)
