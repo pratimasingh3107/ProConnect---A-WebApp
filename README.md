@@ -1,2 +1,45 @@
-# ProConnect---A-WebApp
-ProConnect is an ongoing ReactJS web app that connects professionals and showcases small portfolios using modern UI and responsive design. Built with React, TailwindCSS, and Framer Motion.
+# 🌐 ProConnect
+
+**ProConnect** is an ongoing ReactJS project designed to connect professionals and display their small portfolios in a clean, modern, and responsive way.  
+This project is part of my frontend development learning journey, focusing on React, TailwindCSS, and animation libraries like Framer Motion.
+
+---
+
+## 🚀 Current Status
+- 🔧 In Development  
+- 💻 Built with: React, TailwindCSS, Framer Motion  
+- 🎯 Goal: Create a smooth, professional networking platform interface
+
+---
+
+## 📁 Features (Planned & In Progress)
+- [x] Responsive layout using TailwindCSS  
+- [x] Component-based structure with React  
+- [ ] Dynamic data integration (via API or JSON)  
+- [ ] Authentication and profile pages  
+- [ ] Portfolio showcase section  
+
+---
+
+## 🧠 Learning Objectives
+- Practice React component architecture  
+- Improve responsive design skills  
+- Learn how to manage project updates with Git & GitHub  
+
+---
+
+## 📅 Project Timeline
+This project is ongoing and updated regularly as I learn and improve my frontend development skills.
+
+---
+
+## 📸 Preview (Coming Soon)
+Screenshots and live demo link will be added after deployment.
+
+---
+
+## 📬 Contact
+Developed by **Pratima Singh**  
+Feel free to connect via [LinkedIn](https://www.linkedin.com/in/pratima-singh-947964278/) or explore my other projects on [Portfolio](pratimasingh-portfolio.netlify.app)
+
+---
